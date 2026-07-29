@@ -36,7 +36,7 @@ Asegúrate de tener instalado Python 3.9 o superior.
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/TU_USUARIO/JobTracker.git
+git clone https://github.com/MrHueto/JobTracker.git
 cd JobTracker
 ```
 
